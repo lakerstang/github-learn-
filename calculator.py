@@ -6,8 +6,7 @@ def add(a, b):
 
 def subtract(a, b):
     """返回 a - b 的结果"""
-    # BUG: 减法实现错了，应该是 a - b，写成了 a + b
-    return a + b
+    return a - b
 
 def main():
     print("=== 简易计算器 ===")
